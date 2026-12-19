@@ -1,0 +1,8 @@
+.DS_Store
+.env
+
+# FVM Version Cache
+.fvm/
+
+# Different tmp stuff for AI agents
+tmp/

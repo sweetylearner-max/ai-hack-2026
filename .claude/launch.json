@@ -1,0 +1,74 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "dreambook-local",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/arinasokolova/code/ai_hack_2026/dream_book && exec fvm flutter run -d web-server --web-hostname 127.0.0.1 --web-port 8088"
+      ],
+      "port": 8088
+    },
+    {
+      "name": "dream_book-web",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/olegbezr/Code/ai_hack_2026/dream_book && exec /Users/olegbezr/Code/ai_hack_2026/.fvm/flutter_sdk/bin/flutter run -d web-server --web-hostname 127.0.0.1 --web-port 8099 --dart-define=SUPABASE_URL=http://127.0.0.1:54321 --dart-define=SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0"
+      ],
+      "port": 8099
+    },
+    {
+      "name": "svelte-dream-book",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": [
+        "--dir",
+        "/Users/olegbezr/Code/ai_hack_2026/svelte_dream_book",
+        "dev"
+      ],
+      "port": 5190
+    },
+    {
+      "name": "svelte-dream-book-verify",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": [
+        "--dir",
+        "/Users/olegbezr/Code/ai_hack_2026/svelte_dream_book",
+        "exec",
+        "vite",
+        "dev",
+        "--port",
+        "5193",
+        "--strictPort",
+        "--host"
+      ],
+      "port": 5193
+    },
+    {
+      "name": "js-books-playground",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "--prefix",
+        "/Users/olegbezr/Code/js_books/playground",
+        "dev"
+      ],
+      "port": 5180
+    },
+    {
+      "name": "dreambook-static",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8090",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "/Users/olegbezr/Code/ai_hack_2026/dream_book/build/web"
+      ],
+      "port": 8090
+    }
+  ]
+}
